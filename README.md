@@ -22,8 +22,8 @@ A single-screen Flutter application built with Material 3 that displays a center
 ### Mobile (Narrow Phone Layout)
 ![Profile Card App - Mobile View](screenshots/mobile-view.png)
 
-### Tablet
+### Tablet Layout 
 ![Profile Card App - Tablet View](screenshots/tablet-view.png)
 
-### Desktop
+### Desktop / Full size layout 
 ![Profile Card App - Desktop View](screenshots/desktop-view.png)
