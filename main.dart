@@ -1,4 +1,4 @@
-import 'package:flutter/main.dart';
+import 'package:flutter/material.dart';
 
 void main() => runApp(const ProfileCardApp());
 
@@ -46,7 +46,7 @@ class ProfileCard extends StatelessWidget {
               radius: 40,
               backgroundColor: colorScheme.primaryContainer,
               child: Text(
-                'RK',
+                'KT',
                 style: TextStyle(
                   fontSize: 26,
                   fontWeight: FontWeight.bold,
@@ -56,7 +56,7 @@ class ProfileCard extends StatelessWidget {
             ),
             const SizedBox(height: 16),
             const Text(
-              'Kaustubh R Tripathi ',
+              'Kaustubh Ram Pravesh Tripathi ',
               textAlign: TextAlign.center,
               style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
             ),
