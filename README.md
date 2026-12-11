@@ -20,10 +20,10 @@ A single-screen Flutter application built with Material 3 that displays a center
 ## Screenshots
 
 ### Mobile (Narrow Phone Layout)
-![Profile Card App - Mobile View](screenshots/mobile-view.png)
+<img src="screenshots/mobile-view.png" alt="Profile Card App - Mobile View" width="280" />
 
-### Tablet Layout 
-![Profile Card App - Tablet View](screenshots/tablet-view.png)
+### Tablet Layout
+<img src="screenshots/tablet-view.png" alt="Profile Card App - Tablet View" width="360" />
 
-### Desktop / Full size layout 
-![Profile Card App - Desktop View](screenshots/desktop-view.png)
+### Desktop / Full size layout
+<img src="screenshots/desktop-view.png" alt="Profile Card App - Desktop View" width="420" />
